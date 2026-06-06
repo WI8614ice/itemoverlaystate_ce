@@ -1,0 +1,7 @@
+﻿{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "itemoverlaystate:items/anchor_pos_marker_card/off"
+  }
+}
+
